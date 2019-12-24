@@ -2,7 +2,7 @@
 開いてるページのイベントタイトル一覧を取得できます。（復数ページある時は、復数移動して下さい。自動スクレイピングはしてないです。）
 
 # 使い方
-Chromeで https://www.eventernote.com/users/（自分の名前）/events?page=1 を開く
+Chromeで https://www.eventernote.com/users/（自分の名前）などを開く（欲しいイベントのリストページを開く）
 WindowsはF12、 MacはCtrl+Shift+i を押してコンソール出す。
 以下のコマンドを打つ。
 
